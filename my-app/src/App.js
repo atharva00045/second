@@ -25,7 +25,7 @@ function App() {
         <div className='App1'>
           <div >
             <i class="fa-solid fa-phone"></i>
-            +9291283200
+            +92915345423
           </div>
           <div>
             <i class="fa-solid fa-envelope"></i>
