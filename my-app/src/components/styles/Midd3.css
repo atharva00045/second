@@ -1,0 +1,26 @@
+.lg {
+  color: white;
+  margin-top:33px;
+  font-size: 30px;
+
+}
+
+
+.midd22 {
+  margin: 0 5px;
+  padding:10px;
+  border: 1px solid white;
+  /* width: 35%; */
+  justify-self: center;
+  height: 190px;
+  /* margin-top: 50px; */
+
+  display: flex;
+  background-color: rgb(3, 1, 26);
+  gap:25px
+}
+
+
+.lg2{
+  color: white;
+}

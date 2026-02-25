@@ -1,0 +1,30 @@
+.img{
+    width:150px
+}
+.marquee {
+  overflow: hidden;
+  width: 100%;
+  background: rgb(2, 2, 22); /* optional */
+  padding: 10px 0;
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: scroll 20s linear infinite;
+}
+
+.marquee-track img {
+  height: 100px; /* adjust size */
+  margin: 0 30px;
+}
+
+/* Start fully right and scroll left */
+@keyframes scroll {
+  0% {
+    transform: translateX(100%); /* start off-screen right */
+  }
+  100% {
+    transform: translateX(-100%); /* end fully left */
+  }
+}

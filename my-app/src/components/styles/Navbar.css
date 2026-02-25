@@ -1,0 +1,49 @@
+ .nav2 {
+    background-color: rgb(24, 24, 83);
+    display: flex;
+    justify-content: space-between;
+ }
+
+ .img {
+    padding-left: 50px;
+    padding-top: 10px;
+ }
+
+ .navname {
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    font-size: 15px;
+    gap:18px;
+   margin-top: 18px;
+
+ }
+
+ /* .selectter {
+    background: transparent;
+    color: white;
+    border: none;
+    height: none;
+    display: flex;
+    justify-content: space-between
+ } */
+
+ .btn1{
+   background-color: blueviolet;
+   border-radius: 50px;
+   height:35px;
+   width:110px;
+   border:none;
+   margin-right: 90px;
+   color:white;
+   margin-top: 26px;
+ }
+
+ .selectter{
+   background:transparent;
+   color:white;
+   border:none;
+      margin-top: 18px;
+    font-size: 14px;
+
+ }
